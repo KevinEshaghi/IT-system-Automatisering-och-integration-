@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IntegrationSystem/IntegrationSystem.csproj" />
+  <Project Path="OrderSystem/OrderSystem.csproj" />
+  <Project Path="OTSystem/OTSystem.csproj" />
+</Solution>
