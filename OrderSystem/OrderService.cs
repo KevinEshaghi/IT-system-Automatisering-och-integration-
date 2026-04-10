@@ -18,7 +18,7 @@ public class OrderService
         Console.Write("Product: ");
         var product = Console.ReadLine();
 
-        // Validering (stoppar tom input)
+        
         if (string.IsNullOrWhiteSpace(product))
         {
             Console.WriteLine("Invalid product!");
